@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ulimit -n 65536)",
+      "Bash(npx expo *)",
+      "Bash(watchman --version)",
+      "Read(//Users/codecrafter/**)",
+      "Bash(echo 'ulimit -n 65536')",
+      "Read(//tmp/**)",
+      "Bash(jobs)"
+    ]
+  }
+}
